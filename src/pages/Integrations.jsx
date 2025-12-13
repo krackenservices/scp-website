@@ -1,0 +1,171 @@
+export default function IntegrationsPage() {
+    return (
+        <>
+            {/* Hero */}
+            <section className="pt-32 pb-16 px-6">
+                <div className="max-w-5xl mx-auto">
+                    <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-gray-900 mb-6">
+                        Integrations & Tooling
+                    </h1>
+                    <p className="text-xl text-gray-600 max-w-3xl leading-relaxed">
+                        Tools to scan, validate, and visualize your SCP-defined architecture.
+                    </p>
+                </div>
+            </section>
+
+            {/* Constructor */}
+            <section className="py-16 px-6 bg-gray-50">
+                <div className="max-w-5xl mx-auto">
+                    <div className="flex items-center gap-3 mb-6">
+                        <div className="w-10 h-10 bg-indigo-600 rounded-lg flex items-center justify-center">
+                            <svg className="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                            </svg>
+                        </div>
+                        <h2 className="text-2xl font-semibold">SCP Constructor</h2>
+                        <span className="px-2 py-0.5 bg-green-100 text-green-700 text-xs font-medium rounded">Available</span>
+                    </div>
+
+                    <p className="text-gray-600 mb-8 max-w-3xl">
+                        The core CLI tool for working with SCP manifests. Scan local directories or GitHub organizations,
+                        validate manifests against the schema, build dependency graphs, and export to various formats.
+                    </p>
+
+                    <div className="grid md:grid-cols-2 gap-8 mb-10">
+                        <div>
+                            <h3 className="font-medium text-gray-900 mb-4">Features</h3>
+                            <ul className="space-y-3">
+                                <li className="flex items-start gap-3">
+                                    <svg className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span className="text-gray-600"><strong className="text-gray-900">Validate</strong> — Check scp.yaml files against the JSON Schema</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <svg className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span className="text-gray-600"><strong className="text-gray-900">Scan Local</strong> — Discover scp.yaml files in directories</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <svg className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span className="text-gray-600"><strong className="text-gray-900">Scan GitHub</strong> — Discover manifests across a GitHub organization</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <svg className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span className="text-gray-600"><strong className="text-gray-900">Export Mermaid</strong> — Generate flowchart diagrams</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <svg className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span className="text-gray-600"><strong className="text-gray-900">Sync Neo4j</strong> — Push graph data to Neo4j for querying</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <img
+                                src="/terminal-preview.png"
+                                alt="SCP Constructor CLI output"
+                                className="rounded-xl shadow-lg border border-gray-200"
+                            />
+                        </div>
+                    </div>
+
+                    {/* Usage Examples */}
+                    <div className="space-y-6">
+                        <h3 className="font-medium text-gray-900">Usage</h3>
+
+                        <div className="bg-gray-900 rounded-xl p-6 space-y-4">
+                            <div>
+                                <p className="text-gray-400 text-sm mb-2"># Validate SCP files</p>
+                                <code className="text-gray-300 font-mono text-sm">uv run scp validate ./examples</code>
+                            </div>
+                            <div>
+                                <p className="text-gray-400 text-sm mb-2"># Scan and export to Mermaid diagram</p>
+                                <code className="text-gray-300 font-mono text-sm">uv run scp scan ./repos --export mermaid</code>
+                            </div>
+                            <div>
+                                <p className="text-gray-400 text-sm mb-2"># Scan GitHub organization</p>
+                                <code className="text-gray-300 font-mono text-sm">GITHUB_TOKEN=ghp_xxx uv run scp scan-github myorg --export json</code>
+                            </div>
+                        </div>
+
+                        <a
+                            href="https://github.com/krackenservices/scp-integrations/tree/main/packages/constructor"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-2 px-5 py-2.5 bg-indigo-600 text-white font-medium rounded-lg hover:bg-indigo-700 transition-colors"
+                        >
+                            View on GitHub
+                            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            {/* Mermaid Export */}
+            <section className="py-16 px-6">
+                <div className="max-w-5xl mx-auto">
+                    <h2 className="text-2xl font-semibold mb-6">Mermaid Diagram Export</h2>
+                    <p className="text-gray-600 mb-8 max-w-3xl">
+                        Generate beautiful dependency flowcharts from your SCP manifests. Diagrams include
+                        tier-based styling and show the complete dependency graph across your systems.
+                    </p>
+
+                    <div className="rounded-xl overflow-hidden shadow-lg border border-gray-200">
+                        <img
+                            src="/mermaid-preview.png"
+                            alt="Example Mermaid diagram showing service dependencies"
+                            className="w-full"
+                        />
+                    </div>
+                </div>
+            </section>
+
+            {/* Coming Soon */}
+            <section className="py-16 px-6 bg-gray-50">
+                <div className="max-w-5xl mx-auto">
+                    <h2 className="text-2xl font-semibold mb-8">Coming Soon</h2>
+
+                    <div className="grid md:grid-cols-2 gap-6">
+                        <ComingSoonCard
+                            title="OTel Trace Diffing"
+                            description="Compare declared dependencies against actual OpenTelemetry traces to find discrepancies between theory and reality."
+                        />
+                        <ComingSoonCard
+                            title="Alert Enrichment"
+                            description="Automatically enrich alerts with ownership information and blast radius analysis from SCP manifests."
+                        />
+                        <ComingSoonCard
+                            title="Web Dashboard"
+                            description="Interactive web UI for exploring your architecture graph, viewing system details, and managing manifests."
+                        />
+                        <ComingSoonCard
+                            title="IDE Extensions"
+                            description="VS Code and JetBrains extensions for scp.yaml authoring with autocomplete and validation."
+                        />
+                    </div>
+                </div>
+            </section>
+        </>
+    )
+}
+
+function ComingSoonCard({ title, description }) {
+    return (
+        <div className="p-6 border border-gray-200 rounded-xl bg-white">
+            <div className="flex items-center gap-2 mb-2">
+                <h3 className="font-semibold text-gray-900">{title}</h3>
+                <span className="px-2 py-0.5 bg-amber-100 text-amber-700 text-xs font-medium rounded">Coming Soon</span>
+            </div>
+            <p className="text-gray-600 text-sm leading-relaxed">{description}</p>
+        </div>
+    )
+}
