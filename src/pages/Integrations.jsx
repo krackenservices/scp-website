@@ -83,15 +83,15 @@ export default function IntegrationsPage() {
                         <div className="bg-gray-900 rounded-xl p-6 space-y-4">
                             <div>
                                 <p className="text-gray-400 text-sm mb-2"># Validate SCP files</p>
-                                <code className="text-gray-300 font-mono text-sm">uv run scp validate ./examples</code>
+                                <code className="text-gray-300 font-mono text-sm">uv run scp-cli validate ./examples</code>
                             </div>
                             <div>
                                 <p className="text-gray-400 text-sm mb-2"># Scan and export to Mermaid diagram</p>
-                                <code className="text-gray-300 font-mono text-sm">uv run scp scan ./repos --export mermaid</code>
+                                <code className="text-gray-300 font-mono text-sm">uv run scp-cli scan ./repos --export mermaid</code>
                             </div>
                             <div>
                                 <p className="text-gray-400 text-sm mb-2"># Scan GitHub organization</p>
-                                <code className="text-gray-300 font-mono text-sm">GITHUB_TOKEN=ghp_xxx uv run scp scan-github myorg --export json</code>
+                                <code className="text-gray-300 font-mono text-sm">GITHUB_TOKEN=ghp_xxx uv run scp-cli scan-github myorg --export json</code>
                             </div>
                         </div>
 
