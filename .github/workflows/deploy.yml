@@ -4,11 +4,15 @@ on:
   workflow_dispatch:
     inputs:
       env_name:
-        description: 'Environment to deploy (dev or prod)'
+        description: 'Environment to deploy'
         required: true
         default: 'dev'
+        type: choice
+        options:
+          - dev
+          - prod
       calver_tag:
-        description: 'CalVer tag (yyyy.mmdd.HHMMSS) to promote to prod (leave blank for dev)'
+        description: 'CalVer tag to promote to prod (leave blank for dev)'
         required: false
         default: ''
 
