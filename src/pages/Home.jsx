@@ -52,12 +52,20 @@ export default function HomePage() {
                                 Get Started
                             </a>
                             <a
+                                href="https://github.com/krackenservices/scp-demo"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center px-5 py-2.5 border border-gray-300 text-gray-700 font-medium rounded-lg hover:bg-gray-50 transition-colors"
+                            >
+                                View Demo
+                            </a>
+                            <a
                                 href="https://github.com/krackenservices/scp-definition"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex items-center px-5 py-2.5 border border-gray-300 text-gray-700 font-medium rounded-lg hover:bg-gray-50 transition-colors"
                             >
-                                View on GitHub
+                                GitHub
                             </a>
                         </div>
                     </div>
