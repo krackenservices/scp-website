@@ -35,7 +35,7 @@ jobs:
       - name: Generate CalVer tag
         id: setver
         run: |
-          VERSION=$(date -u +"%YYYY%m%d%H%M%S")
+          VERSION=$(date -u +"%Y%m%d%H%M%S")
           echo "calver_tag=$VERSION" >> $GITHUB_OUTPUT
 
       - run: tar -czf dist.tar.gz dist
