@@ -110,8 +110,92 @@ export default function IntegrationsPage() {
                 </div>
             </section>
 
-            {/* Mermaid Export */}
+            {/* SCP Viewer */}
             <section className="py-16 px-6">
+                <div className="max-w-5xl mx-auto">
+                    <div className="flex items-center gap-3 mb-6">
+                        <div className="w-10 h-10 bg-indigo-600 rounded-lg flex items-center justify-center">
+                            <svg className="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                            </svg>
+                        </div>
+                        <h2 className="text-2xl font-semibold">SCP Viewer</h2>
+                        <span className="px-2 py-0.5 bg-green-100 text-green-700 text-xs font-medium rounded">Available</span>
+                    </div>
+
+                    <p className="text-gray-600 mb-8 max-w-3xl">
+                        Interactive web dashboard for visualizing and exploring your SCP architecture graph.
+                        Powered by Neo4j for querying and Cytoscape.js for visualization.
+                    </p>
+
+                    <div className="grid md:grid-cols-2 gap-8 mb-10">
+                        <div>
+                            <h3 className="font-medium text-gray-900 mb-4">Features</h3>
+                            <ul className="space-y-3">
+                                <li className="flex items-start gap-3">
+                                    <svg className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span className="text-gray-600"><strong className="text-gray-900">Graph Visualization</strong> — Interactive dependency graph with Cytoscape.js</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <svg className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span className="text-gray-600"><strong className="text-gray-900">REST API</strong> — OpenAPI-documented API for querying systems</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <svg className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span className="text-gray-600"><strong className="text-gray-900">Neo4j Backend</strong> — Powerful graph database for complex queries</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <svg className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span className="text-gray-600"><strong className="text-gray-900">Auto Scanner</strong> — Python scanner to populate graph from scp.yaml files</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    {/* Quick Start */}
+                    <div className="space-y-6">
+                        <h3 className="font-medium text-gray-900">Quick Start</h3>
+
+                        <div className="bg-gray-900 rounded-xl p-6 space-y-4">
+                            <div>
+                                <p className="text-gray-400 text-sm mb-2"># Start all services with Docker</p>
+                                <code className="text-gray-300 font-mono text-sm">make up</code>
+                            </div>
+                            <div>
+                                <p className="text-gray-400 text-sm mb-2"># Run scanner to populate graph</p>
+                                <code className="text-gray-300 font-mono text-sm">make scan</code>
+                            </div>
+                            <div>
+                                <p className="text-gray-400 text-sm mb-2"># Open in browser</p>
+                                <code className="text-gray-300 font-mono text-sm">http://localhost:3000</code>
+                            </div>
+                        </div>
+
+                        <a
+                            href="https://github.com/krackenservices/scp-viewer"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-2 px-5 py-2.5 bg-indigo-600 text-white font-medium rounded-lg hover:bg-indigo-700 transition-colors"
+                        >
+                            View on GitHub
+                            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            {/* Mermaid Export */}
+            <section className="py-16 px-6 bg-gray-50">
                 <div className="max-w-5xl mx-auto">
                     <h2 className="text-2xl font-semibold mb-6">Mermaid Diagram Export</h2>
                     <p className="text-gray-600 mb-8 max-w-3xl">
@@ -130,11 +214,11 @@ export default function IntegrationsPage() {
             </section>
 
             {/* Coming Soon */}
-            <section className="py-16 px-6 bg-gray-50">
+            <section className="py-16 px-6">
                 <div className="max-w-5xl mx-auto">
                     <h2 className="text-2xl font-semibold mb-8">Coming Soon</h2>
 
-                    <div className="grid md:grid-cols-2 gap-6">
+                    <div className="grid md:grid-cols-3 gap-6">
                         <ComingSoonCard
                             title="OTel Trace Diffing"
                             description="Compare declared dependencies against actual OpenTelemetry traces to find discrepancies between theory and reality."
@@ -142,10 +226,6 @@ export default function IntegrationsPage() {
                         <ComingSoonCard
                             title="Alert Enrichment"
                             description="Automatically enrich alerts with ownership information and blast radius analysis from SCP manifests."
-                        />
-                        <ComingSoonCard
-                            title="Web Dashboard"
-                            description="Interactive web UI for exploring your architecture graph, viewing system details, and managing manifests."
                         />
                         <ComingSoonCard
                             title="IDE Extensions"

@@ -153,9 +153,12 @@ export default function HomePage() {
                             title="Validate"
                             description="Use the JSON Schema to validate your manifest."
                         >
-                            <div className="bg-gray-900 rounded-lg p-4">
-                                <code className="text-sm text-gray-300 font-mono">
-                                    npx ajv validate -s spec/scp.schema.json -d scp.yaml
+                            <div className="bg-gray-900 rounded-lg p-4 space-y-2">
+                                <code className="text-sm text-gray-300 font-mono block">
+                                    uv tool install check-jsonschema
+                                </code>
+                                <code className="text-sm text-gray-300 font-mono block">
+                                    check-jsonschema --schemafile spec/scp.schema.json scp.yaml
                                 </code>
                             </div>
                         </Step>

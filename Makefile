@@ -12,7 +12,7 @@ dev: ## Start development server
 build: ## Build for production
 	npm run build
 
-preview: ## Preview production build locally
+preview: build ## Preview production build locally
 	npm run preview
 
 lint: ## Run ESLint
