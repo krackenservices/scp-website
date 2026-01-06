@@ -1,6 +1,7 @@
 import './index.css'
 import { BrowserRouter, Routes, Route, Link, useLocation } from 'react-router-dom'
 import HomePage from './pages/Home'
+import WhyPage from './pages/Why'
 import IntegrationsPage from './pages/Integrations'
 import SpecificationPage from './pages/Specification'
 
@@ -11,6 +12,7 @@ function App() {
         <Navigation />
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/why" element={<WhyPage />} />
           <Route path="/spec" element={<SpecificationPage />} />
           <Route path="/integrations" element={<IntegrationsPage />} />
         </Routes>
@@ -38,6 +40,12 @@ function Navigation() {
             className={`hover:text-gray-900 transition-colors ${location.pathname === '/' ? 'text-gray-900 font-medium' : ''}`}
           >
             Home
+          </Link>
+          <Link
+            to="/why"
+            className={`hover:text-gray-900 transition-colors ${location.pathname === '/why' ? 'text-gray-900 font-medium' : ''}`}
+          >
+            Why SCP?
           </Link>
           <Link
             to="/spec"
@@ -76,6 +84,9 @@ function Footer() {
           <span className="font-medium">System Capability Protocol</span>
         </Link>
         <div className="flex items-center gap-6 text-sm text-gray-600">
+          <Link to="/why" className="hover:text-gray-900 transition-colors">
+            Why SCP?
+          </Link>
           <Link to="/spec" className="hover:text-gray-900 transition-colors">
             Specification
           </Link>
