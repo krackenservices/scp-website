@@ -4,6 +4,7 @@ import HomePage from './pages/Home'
 import WhyPage from './pages/Why'
 import IntegrationsPage from './pages/Integrations'
 import SpecificationPage from './pages/Specification'
+import SDKPage from './pages/SDK'
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/why" element={<WhyPage />} />
           <Route path="/spec" element={<SpecificationPage />} />
+          <Route path="/sdk" element={<SDKPage />} />
           <Route path="/integrations" element={<IntegrationsPage />} />
         </Routes>
         <Footer />
@@ -54,6 +56,12 @@ function Navigation() {
             Specification
           </Link>
           <Link
+            to="/sdk"
+            className={`hover:text-gray-900 transition-colors ${location.pathname === '/sdk' ? 'text-gray-900 font-medium' : ''}`}
+          >
+            SDK
+          </Link>
+          <Link
             to="/integrations"
             className={`hover:text-gray-900 transition-colors ${location.pathname === '/integrations' ? 'text-gray-900 font-medium' : ''}`}
           >
@@ -89,6 +97,9 @@ function Footer() {
           </Link>
           <Link to="/spec" className="hover:text-gray-900 transition-colors">
             Specification
+          </Link>
+          <Link to="/sdk" className="hover:text-gray-900 transition-colors">
+            SDK
           </Link>
           <Link to="/integrations" className="hover:text-gray-900 transition-colors">
             Integrations
